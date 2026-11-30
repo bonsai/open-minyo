@@ -27,6 +27,7 @@
 - プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
 - 作戦：docs/strategy.md（目的・段取り・時間割・並行トラック・弱みの正本）
+- 成果物タイムライン：docs/timeline.md（全成果物を1本の時間軸に並べた索引。検索できる書き出しは docs/timeline.html）
 - アクションプラン：docs/action-plan.md
 - 進行ログ：docs/progress.md
 - アンケート設計：docs/survey-design.md

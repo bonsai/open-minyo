@@ -3,6 +3,7 @@
 > 本書（board.md）が正本です。board.html は同じ内容の書き出しです。
 > 各リストは最大7件まで。デプロイは将来 Cloudflare を予定し、今は GitHub に正本を置き、Space と Dropbox で見られるようにしています。
 > 作戦の全体像は docs/strategy.md（正本）、週次計画は docs/action-plan.md。
+> 成果物の時系列索引は docs/timeline.md（検索できる書き出しは docs/timeline.html）。
 > 更新：2026-12-01
 
 ## できたこと（7件）

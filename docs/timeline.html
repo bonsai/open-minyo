@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成果物タイムライン ― オープン民謡</title>
+<style>
+* { box-sizing: border-box;}
+body { margin: 0; font-family: "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; background: #fff8ee; color: #33241a;}
+header { background: linear-gradient(135deg, #e4572e, #f2a03d); color: #fff; padding: 20px 16px 14px;}
+header h1 { margin: 0 0 4px; font-size: 22px;}
+header p { margin: 0; font-size: 13px; opacity:.95;}
+.tools { position: sticky; top: 0; background: #fff8ee; padding: 10px 12px 6px; border-bottom: 2px solid #f2a03d; z-index: 5;}
+#q { width: 100%; padding: 10px 12px; font-size: 16px; border: 2px solid #e4572e; border-radius: 10px; background: #fff; color: #33241a;}
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;}
+.chip { border: 2px solid #b08968; background: #fff; color: #5b4232; border-radius: 999px; padding: 4px 12px; font-size: 13px; cursor: pointer;}
+.chip.on { background: #e4572e; border-color: #e4572e; color: #fff;}
+#count { font-size: 12px; color: #8a6d5a; margin: 8px 2px 0;}
+main { padding: 6px 12px 40px; max-width: 860px; margin: 0 auto;}
+h2.day { font-size: 16px; margin: 22px 0 8px; padding-left: 8px; border-left: 6px solid #e4572e;}
+.e { background: #fff; border: 1px solid #ecd9c3; border-radius: 10px; padding: 10px 12px; margin: 8px 0;}
+.meta { font-size: 12px; color: #8a6d5a; margin-bottom: 4px;}
+.cat { display: inline-block; font-weight: bold; border-radius: 6px; padding: 1px 8px; margin-right: 6px; color: #fff;}
+.c-実装 { background: #2a9d8f;}.c-データ { background: #4361ee;}.c-文書 { background: #e4572e;}
+.c-動画 { background: #9b5de5;}.c-その他 { background: #6c757d;}
+.title { font-size: 15px; font-weight: bold; line-height: 1.5;}
+.loc { font-size: 12.5px; color: #5b4232; margin-top: 4px; word-break: break-all; line-height: 1.5;}
+.loc::before { content: "置き場："; color: #8a6d5a;}
+#empty { display: none; text-align: center; color: #8a6d5a; padding: 30px 0;}
+@media (prefers-color-scheme: dark) {
+body { background: #1d140e; color: #f3e6d8;}
+.tools { background: #1d140e;}
+#q { background: #2b1d13; color: #f3e6d8;}
+.chip { background: #2b1d13; color: #e8d5c0;}
+.e { background: #2b1d13; border-color: #4d3623;}
+.loc { color: #d9c3ab;}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>🎐 成果物タイムライン ― オープン民謡</h1>
+<p>全成果物を1本の時間軸に並べた索引。置き場は「repo名＋フルパス」。正本は bonsai/open-minyo の docs/timeline.md</p>
+</header>
+<div class="tools">
+<input id="q" type="search" placeholder="検索（例：海南、ボーン、レーダー、1919）" autocomplete="off">
+<div class="chips" id="chips"></div>
+<p id="count"></p>
+</div>
+<main id="list"></main>
+<p id="empty">見つかりませんでした。言葉を変えてみてください。</p>
+<script>
+const DATA = [{"d": "2026-10-13", "c": "データ", "t": "bonsai/min-yoh-abc 創設 ― 民謡シリーズの正本データ（曲別フォルダ、安来節から開始）", "l": "bonsai/min-yoh-abc（当時の構成。現行は monorepo の zine/・content/）"}, {"d": "2026-10-13", "c": "実装", "t": "民謡ABCの投票サイト原型と PWA（100曲→26曲の投票、マガジンリーダーの原型）", "l": "bonsai/min-yoh-abc"}, {"d": "2026-10-13", "c": "実装", "t": "bonsai/neo-minyo-land 創設 ― どじょうすくいゲームと静的ゲーム基盤", "l": "bonsai/neo-minyo-land の game/"}, {"d": "2026-11-01", "c": "実装", "t": "裏拍リズムゲーム「安来節は裏」の HTML", "l": "bonsai/neo-minyo-land の ura-rhythm-game.html"}, {"d": "2026-11-05", "c": "文書", "t": "ZINE MIN'YO ABC のジン企画書と原稿メモ", "l": "現 bonsai/min-yoh-abc の content/"}, {"d": "2026-11-08", "c": "文書", "t": "ZINE MIN'YO ABC 第1巻・第2巻の制作物一式（JSON駆動組版・FORMAT・原稿）", "l": "現 bonsai/min-yoh-abc の zine/（正本は zine/zine-data.json）"}, {"d": "2026-11-08", "c": "データ", "t": "民謡クイズ30問（安来節・おてもやん・江州音頭）とレシート型クイズPWA", "l": "現 bonsai/min-yoh-abc の content/"}, {"d": "2026-11-08", "c": "その他", "t": "部門再編 ― min-yoh-abc の内容を neo-minyo-land へ統合（当時の正本は land 側）", "l": "bonsai/neo-minyo-land の editorial/"}, {"d": "2026-11-09", "c": "文書", "t": "neo-minyo-land を6局＋WEB／DBの3層に再編（エージェンシー設計）", "l": "bonsai/neo-minyo-land の AGENCY.md"}, {"d": "2026-11-13", "c": "文書", "t": "旅する民謡ゲームの MRD（UDC2026 の開発意図）", "l": "bonsai/neo-minyo-land の docs/MRD.md"}, {"d": "2026-11-16", "c": "文書", "t": "UDC2026 応募企画書セット ― 企画書 v1.0 と売り込み企画書 PLAN-1〜4", "l": "bonsai/neo-minyo-land の docs/RESEARCH-PLAN.md"}, {"d": "2026-11-16", "c": "文書", "t": "共通戦略「糖衣」と共通理念「データで人が動く」、自治体の成績表 SCORECARD", "l": "bonsai/neo-minyo-land の docs/STRATEGY.md、docs/SCORECARD.md"}, {"d": "2026-11-16", "c": "実装", "t": "MINYO-GO 歌地図（スポット地図＋メダル取得の原型）", "l": "bonsai/neo-minyo-land の minyo-go/map.html"}, {"d": "2026-11-16", "c": "データ", "t": "bonsai/1919 創設 ― 全国自治体のマスター基盤（1,741自治体）と公式サイト候補の収集", "l": "bonsai/1919 の data/、schemas/"}, {"d": "2026-11-19", "c": "データ", "t": "bonsai/1919 に文化行政評価の枠組みと、おてもやん（熊本市）のパイロット調査", "l": "bonsai/1919 の frameworks/、records/cultural-resources/cr-jp-kumamoto-otemoyan/"}, {"d": "2026-11-19", "c": "実装", "t": "odorahnya ― 権利ゲート付き MediaPipe ポーズ抽出ツールと民謡映像カタログ", "l": "bonsai/neo-minyo-land の odorahnya/"}, {"d": "2026-11-19", "c": "データ", "t": "和歌山の民謡スポット候補データと距離リング（後の32km＝8里の原型）", "l": "bonsai/neo-minyo-land の minyo-go/data/"}, {"d": "2026-11-24", "c": "データ", "t": "和歌山民謡サーベイと Spotify プレイリスト「和歌山民謡 総覧」（全11曲）", "l": "https://open.spotify.com/playlist/3f91N1HpmVikgCal18mxBG （調査文書は bonsai/neo-minyo-land）"}, {"d": "2026-11-24", "c": "文書", "t": "Minyo Crusaders 調査ワークスペース（インタビュー資料の目録・文献サーベイ）", "l": "bonsai/neo-minyo-land の調査文書（目録は docs/contents.md）"}, {"d": "2026-11-24", "c": "文書", "t": "odorahnya の進め方を確定（まず小さく1つ、12/27まで）", "l": "bonsai/neo-minyo-land の docs/odorahnya-plan.md"}, {"d": "2026-11-25 07:09", "c": "文書", "t": "民謡レーダーの企画 ― 音声案内ナビとの2アプリ構想、徒歩ロジー", "l": "bonsai/kaidou-minyou の doc/CONCEPT.md"}, {"d": "2026-11-25 07:13", "c": "データ", "t": "奈良スポット8件・ルート3本と濃い道グラフ", "l": "bonsai/kaidou-minyou の data/nara.json、data/nara-graph.json"}, {"d": "2026-11-25 20:22", "c": "文書", "t": "レーダーの UX/UI 設計（言葉のみで設計、年齢で4モードに分岐）", "l": "現 bonsai/minyo-radar の spec/ux.yaml、spec/ui.yaml"}, {"d": "2026-11-25 20:46", "c": "データ", "t": "和歌山スポット7件を確定（コンペ W-A 案を採用）", "l": "bonsai/kaidou-minyou の data/wakayama.json"}, {"d": "2026-11-25 20:47", "c": "実装", "t": "レーダーアプリ本体と Capacitor APK 基盤、GitHub Actions ビルド", "l": "現 bonsai/minyo-radar の src/www/index.html、src/"}, {"d": "2026-11-25 20:53", "c": "動画", "t": "投資家向け30秒CM ― 脚本とナレーション原稿 v3、音声は TTS 合成", "l": "現 bonsai/minyo-radar の doc/cm-30s.md、cm/narration.mp3"}, {"d": "2026-11-25 21:22", "c": "動画", "t": "CMラフ版を GitHub Pages に公開", "l": "https://bonsai.github.io/kaidou-minyou/cm.html"}, {"d": "2026-11-25 21:23", "c": "データ", "t": "隣県データ（大阪・徳島・三重 各7件）で全図が5県36スポットに", "l": "bonsai/kaidou-minyou の data/、全図 https://bonsai.github.io/kaidou-minyou/region-map.html"}, {"d": "2026-11-25 22:23", "c": "実装", "t": "Web版レーダー（app.html）を GitHub Pages に公開", "l": "https://bonsai.github.io/kaidou-minyou/app.html"}, {"d": "2026-11-25", "c": "その他", "t": "民謡レーダー APK（デバッグモード版）を手元に配置", "l": "~/workspace/your_files/minyo-radar/app-debug.apk"}, {"d": "2026-11-26 06:01", "c": "データ", "t": "民謡ネットワーク ― 36ノード45エッジ（県境13本）、確信度つき schema 2", "l": "bonsai/kaidou-minyou の data/network.json、可視化 network.html"}, {"d": "2026-11-30", "c": "その他", "t": "定期便「サブちゃんとの交換日記」を DB 方式に移行（全112日分を DB 化、毎日更新）", "l": "正本 ~/workspace/projects/sub-diary/diary-db.jsonl、成果物は Dropbox /SUB/交換日記/"}, {"d": "2026-11-30", "c": "文書", "t": "Space「サブちゃん企画集」― 全国制覇の企画マップ＋やりたいこと回転寿司（全27企画）", "l": "Space（slug: sabutiyanqi-hua-ji）、写しは Dropbox /SUB/spaces/"}, {"d": "2026-11-30", "c": "文書", "t": "bonsai/min-yoh-abc を monorepo 化 ― 本誌・レシート・コンテンツを集約し出版の正本に", "l": "bonsai/min-yoh-abc の zine/、receipt/、content/"}, {"d": "2026-11-30", "c": "データ", "t": "Dropbox /ABC の素材を照合し、新規6件を monorepo へ追加（D6_校正版のみ容量上限で除外）", "l": "bonsai/min-yoh-abc の content/assets/"}, {"d": "2026-11-30", "c": "文書", "t": "ユカキチさん用レシートを PDF 化", "l": "bonsai/min-yoh-abc の content/yukakichi/receipt.pdf"}, {"d": "2026-12-01 03:26", "c": "データ", "t": "bonsai/zenkoku-seiha 創設 ― 5県サーベイ・愛知プレイリスト・ご当地ソング音源", "l": "bonsai/zenkoku-seiha の SURVEY.md、aichi-playlist.json、ytdl-aichi/"}, {"d": "2026-12-01 04:24", "c": "データ", "t": "海南小唄のボーン化 PoC ― 紙の振付図17手順からボーンデータ化", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/poses.json"}, {"d": "2026-12-01 04:24", "c": "動画", "t": "海南小唄の棒人形動画（ボーンの再生確認用）", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/kainan-kouta-bone.mp4"}, {"d": "2026-12-01 04:31", "c": "文書", "t": "盆踊りボーン計画（サブちゃん向け企画まとめ）", "l": "bonsai/zenkoku-seiha の docs/bone-project-summary.html"}, {"d": "2026-12-01 04:41", "c": "動画", "t": "海南小唄3段階動画（紙→ボーン→アバター→海ニャン、55秒）", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/kainan-kouta-3stages.mp4"}, {"d": "2026-12-01 04:44", "c": "データ", "t": "5県の曲リスト（各県10曲以上）と音源の初回取得、和歌山資料写真14枚", "l": "bonsai/zenkoku-seiha の prefectures/、wakayama-shiryo/"}, {"d": "2026-12-01 04:48", "c": "文書", "t": "自治体アンケート設計（質問12問、無回答も評価に含める、差出人の見せ方）", "l": "bonsai/open-minyo の docs/survey-design.md"}, {"d": "2026-12-01 04:51", "c": "文書", "t": "名義後援の説明資料（A4・1枚）", "l": "bonsai/open-minyo の docs/endorsement-brief.pdf"}, {"d": "2026-12-01 04:54", "c": "文書", "t": "アクションプラン7分割（個人応募、プレゼンは竹村千夏さんに依頼）", "l": "bonsai/open-minyo の docs/action-plan.md"}, {"d": "2026-12-01 05:04", "c": "文書", "t": "サブちゃん向け説明資料（A4・4ページ）", "l": "bonsai/zenkoku-seiha の docs/subchan-brief.pdf（写しは Dropbox /SUB/オープン民謡/サブちゃん説明.pdf）"}, {"d": "2026-12-01 05:04", "c": "文書", "t": "UDC事務局への質問の下書き", "l": "bonsai/open-minyo の docs/udc-secretariat-question.md"}, {"d": "2026-12-01 05:09", "c": "その他", "t": "ハブ repo bonsai/open-minyo を新設 ― 計画文書と登録簿を集約", "l": "bonsai/open-minyo の docs/repo-map.json"}, {"d": "2026-12-01 05:09", "c": "文書", "t": "bonsai/neo-minyo-land をデプロイ特化に変更し、モノレポ目録を作成", "l": "bonsai/neo-minyo-land の docs/contents.md"}, {"d": "2026-12-01 05:12", "c": "データ", "t": "ご当地ソング取り直し ― 北海道12曲・奈良8曲を取得", "l": "bonsai/zenkoku-seiha の ytdl-hokkaido/、ytdl-nara/"}, {"d": "2026-12-01 05:13", "c": "文書", "t": "アクションプランを3週間設計に更新し、進行ログを開始", "l": "bonsai/open-minyo の docs/action-plan.md、docs/progress.md"}, {"d": "2026-12-01 05:15", "c": "文書", "t": "キャッチコピー「盆からボーン、ボーンから盆」と副題「オープンミンヨウコトハジメ」を採用", "l": "bonsai/open-minyo の README.md"}, {"d": "2026-12-01 05:18", "c": "データ", "t": "海南音頭のボーン化（実例2曲目、振付20手順）", "l": "bonsai/zenkoku-seiha の bone/kainan-ondo/poses.json"}, {"d": "2026-12-01 05:18", "c": "動画", "t": "海南音頭の棒人形動画と海ニャン簡易版", "l": "bonsai/zenkoku-seiha の bone/kainan-ondo/kainan-ondo-bone.mp4"}, {"d": "2026-12-01 05:20", "c": "文書", "t": "提案資料とプレゼン資料（正本は md、PDF は書き出し）", "l": "bonsai/open-minyo の docs/proposal.md、docs/slides.md"}, {"d": "2026-12-01 05:25", "c": "データ", "t": "bonsai/open-minyo-collaborators 新設 ― 協力者データ基盤（団体・個人の2層）", "l": "bonsai/open-minyo-collaborators の data/organizations.jsonl、data/people.jsonl、schemas/"}, {"d": "2026-12-01 05:26", "c": "文書", "t": "アンケート UI/UX 提案と、触れるプロトタイプ", "l": "bonsai/open-minyo の docs/survey-uiux.md、docs/survey-prototype.html"}, {"d": "2026-12-01 05:29", "c": "データ", "t": "竹村千夏さんを協力者として登録（奈良担当をお願いする予定）", "l": "bonsai/open-minyo-collaborators の data/people.jsonl"}, {"d": "2026-12-01 05:31", "c": "その他", "t": "Dropbox 共有フォルダ /SUB/オープン民謡/ を新設 ― 共有コピーの置き場（16ファイル）", "l": "Dropbox /SUB/オープン民謡/（はじめに（リンク集）.txt ほか）"}, {"d": "2026-12-01 05:33", "c": "文書", "t": "交換日記（開発履歴）― プロジェクトの歩みを日記形式で記録", "l": "bonsai/open-minyo の docs/dev-diary.md"}, {"d": "2026-12-01 05:38", "c": "文書", "t": "つなぎ方の提案（データ同士の接続アイデア7件）", "l": "bonsai/open-minyo の docs/connections.md"}, {"d": "2026-12-01 05:40", "c": "データ", "t": "ご当地ソング×レーダー接続（spot-songs join、36スポット中19件に曲を接続）", "l": "bonsai/kaidou-minyou の data/spot-songs.json"}, {"d": "2026-12-01 05:40", "c": "データ", "t": "協力者レコードマップ（協力者の索引）", "l": "bonsai/open-minyo-collaborators の records/record-map.md"}, {"d": "2026-12-01 05:40", "c": "その他", "t": "定期便 cron「サブちゃんへのお手紙」を新設（毎日 08:06 ごろ、初回は同日朝）", "l": "Dropbox /SUB/オープン民謡/お手紙/ に毎日配置"}, {"d": "2026-12-01 05:41", "c": "文書", "t": "進行ボードを新設（board.md／board.html と Space「Open Minyo Board」）", "l": "bonsai/open-minyo の docs/board.md、Space https://muse.ai/s/open-minyo-board-ij6xuzxnxjtxqxpxk/5OkOSrJz2aPnbck4zxP_LNLTvbHj91EywPrKJ2lT4To"}, {"d": "2026-12-01 05:41", "c": "実装", "t": "Blender＋three-vrm PoC ― 海ニャンの生成スクリプトと VRM ビューア（2曲分）", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/blender/、bone/kainan-kouta/vrm-viewer.html、bone/kainan-ondo/vrm-viewer.html"}, {"d": "2026-12-01 05:45", "c": "文書", "t": "進行ボードに時間セクションを追加（締切カウントダウン・週次計画・定期便・1日5時間）", "l": "bonsai/open-minyo の docs/board.md、docs/board.html"}, {"d": "2026-12-01 05:46", "c": "文書", "t": "カレンダー（締切・旅程の一覧テキスト）", "l": "bonsai/open-minyo の docs/calendar.md（写しは Dropbox /SUB/オープン民謡/カレンダー.txt）"}, {"d": "2026-12-01 05:47", "c": "その他", "t": "定期便 cron「朝のリマインダー」を新設（毎朝、進行ボードとカレンダーから配信）", "l": "メインチャットへ配信"}, {"d": "2026-12-01 05:48", "c": "文書", "t": "対外の触れ込み「ITに詳しくない人のために、オープン民謡データベースを作る」を決定", "l": "bonsai/open-minyo の README.md、docs/progress.md"}, {"d": "2026-12-01 05:49", "c": "文書", "t": "応募の顔をプロジェクト名「オープン民謡」に決定", "l": "bonsai/open-minyo の docs/action-plan.md、docs/progress.md"}, {"d": "2026-12-01 05:52", "c": "文書", "t": "攻略順を決定 ― まず海南市、次に和歌山県", "l": "bonsai/open-minyo の docs/progress.md"}, {"d": "2026-12-01 05:52", "c": "その他", "t": "音楽生成ツール ACE-Step を導入（clone＋venv、import 確認済み。生成の実用速度は未検証）", "l": "~/workspace/tools/ACE-Step、~/workspace/venvs/ace-step"}, {"d": "2026-12-01 05:53", "c": "データ", "t": "海南小唄「踊りの楽譜」― 音楽と踊りの同期マスター（機械可読 JSON が正本）", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/score/dance-score.json（人間用は score/cue-sheet.csv、score/score.html）"}, {"d": "2026-12-01 05:56", "c": "文書", "t": "海南デモ ― 地元の人から市役所へつなぐ紹介シート PDF とデモ HTML", "l": "bonsai/open-minyo の docs/kainan-demo.pdf、docs/kainan-demo.html（写しは Dropbox /SUB/オープン民謡/）"}, {"d": "2026-12-01 06:00", "c": "データ", "t": "海南文化協会のサーベイ ― 団体情報と窓口を記録", "l": "bonsai/1919 の data/stakeholders.jsonl、records/organizations/org-jp-wakayama-kainan-bunka-kyokai/"}, {"d": "2026-12-01 06:00", "c": "文書", "t": "ヨコウチリサーチ企画メニュー（データ構築／DJイベント／街歩き／謎解き）", "l": "~/workspace/projects/yokouchi-research/menu.pdf（原稿は menu.md）"}, {"d": "2026-12-01 06:02", "c": "データ", "t": "海南小唄の譜面読み取り記録（工尺譜ふう文字譜。音高は未同定・要確認）", "l": "bonsai/zenkoku-seiha の bone/kainan-kouta/music/notes.json"}, {"d": "2026-12-01 06:06", "c": "文書", "t": "作戦文書 ― 目的・段取り・時間割・並行トラック・弱みを1本にまとめた", "l": "bonsai/open-minyo の docs/strategy.md"}, {"d": "2026-12-01", "c": "その他", "t": "定期便 cron「ご当地ソング毎朝プレイリスト」を新設（1日1県、初回は同日 09:31 ごろ愛知県から）", "l": "Spotify プレイリスト（選曲記録は bonsai/zenkoku-seiha の gotouchi-*.json）"}, {"d": "2026-12-01", "c": "文書", "t": "成果物タイムライン（この索引）", "l": "bonsai/open-minyo の docs/timeline.md（検索用は docs/timeline.html）"}];
+const CATS = ["全て", "実装", "データ", "文書", "動画", "その他"];
+let cat = "全て";
+const chips = document.getElementById("chips");
+CATS.forEach(c => {
+const b = document.createElement("button");
+b.className = "chip" + (c === "全て"? " on": "");
+b.textContent = c;
+b.onclick = () => { cat = c; document.querySelectorAll(".chip").forEach(x => x.classList.toggle("on", x.textContent === c)); render();};
+chips.appendChild(b);
+});
+const q = document.getElementById("q");
+q.addEventListener("input", render);
+function esc(s) { return s.replace(/&/g, "&amp;").replace(/</g, "&lt;");}
+function render() {
+const kw = q.value.trim();
+const hit = DATA.filter(e => (cat === "全て" || e.c === cat) && (!kw || (e.d + e.t + e.l + e.c).includes(kw)));
+document.getElementById("count").textContent = hit.length + " 件 / 全 " + DATA.length + " 件";
+document.getElementById("empty").style.display = hit.length? "none": "block";
+let out = "", day = "";
+for (const e of hit) {
+const d = e.d.slice(0, 10);
+if (d!== day) { day = d; out += '<h2 class="day">' + d + "</h2>";}
+const time = e.d.length > 10? e.d.slice(11): "";
+out += '<div class="e"><div class="meta">' + (time? time + " ": "") +
+'<span class="cat c-' + e.c + '">' + e.c + "</span></div>" +
+'<div class="title">' + esc(e.t) + '</div><div class="loc">' + esc(e.l) + "</div></div>";
+}
+document.getElementById("list").innerHTML = out;
+}
+render();
+</script>
+</body>
+</html>
