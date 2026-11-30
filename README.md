@@ -20,6 +20,7 @@
 
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
 - アクションプラン：docs/action-plan.md
+- 進行ログ：docs/progress.md
 - アンケート設計：docs/survey-design.md
 - 名義後援の説明資料：docs/endorsement-brief.pdf
 - UDC事務局への質問（下書き）：docs/udc-secretariat-question.md
