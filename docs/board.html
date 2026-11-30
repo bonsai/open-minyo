@@ -44,6 +44,19 @@
     display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700;
     background: #f3ece2; color: #8a6d3b; border-radius: 6px; padding: 1px 8px;
   }
+  section.time-wrap { max-width: 1200px; margin: 28px auto 0; }
+  section.time-wrap h2 { font-size: 20px; color: #d35400; margin-bottom: 10px; text-align: center; }
+  .time-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media (max-width: 860px) { .time-grid { grid-template-columns: 1fr; } }
+  .time-box { background: #fff; border: 3px solid #e91e63; border-radius: 18px; padding: 16px 14px 10px; }
+  .time-box h3 { font-size: 16px; margin-bottom: 10px; color: #c2185b; }
+  .cd { display: flex; justify-content: space-between; align-items: baseline; background: #fff0f5; border-radius: 10px; padding: 8px 12px; margin-bottom: 8px; font-size: 14px; line-height: 1.5; }
+  .cd .days { font-size: 20px; font-weight: 800; color: #e91e63; white-space: nowrap; margin-left: 8px; }
+  .time-box ul { list-style: none; font-size: 14px; line-height: 1.7; }
+  .time-box li { background: #fff8fb; border-radius: 10px; padding: 8px 12px; margin-bottom: 8px; }
+  .time-box li b { color: #c2185b; }
+  .day5 { max-width: 1200px; margin: 0 auto 16px; text-align: center; }
+  .day5 span { display: inline-block; background: #e91e63; color: #fff; font-weight: 800; font-size: 16px; border-radius: 999px; padding: 8px 22px; }
   section.table-wrap { max-width: 1200px; margin: 28px auto 0; }
   section.table-wrap h2 { font-size: 20px; color: #d35400; margin-bottom: 10px; text-align: center; }
   table {
@@ -98,6 +111,35 @@
     <div class="card"><b>民謡フリーペーパーの企画を具体化する</b>新企画。形を決めていく。</div>
   </div>
 </div>
+
+<section class="time-wrap">
+  <h2>⏰ 時間</h2>
+  <div class="day5"><span>1日のプロジェクト時間：5時間（みかん援農と両立）</span></div>
+  <div class="time-grid">
+    <div class="time-box">
+      <h3>⌛ 締切カウントダウン（2026-12-01 基準）</h3>
+      <div class="cd"><span>12/13（日）名古屋イベント</span><span class="days">あと12日</span></div>
+      <div class="cd"><span>12/27（日）UDC本応募</span><span class="days">あと26日</span></div>
+      <div class="cd"><span>2027/2/20（土）最終審査</span><span class="days">あと81日</span></div>
+    </div>
+    <div class="time-box">
+      <h3>🗓 3週間の週次計画</h3>
+      <ul>
+        <li><b>第1週（12/1–7）</b><br>デザイン確定と後援依頼</li>
+        <li><b>第2週（12/8–14）</b><br>アンケート送付と名古屋の現地調査</li>
+        <li><b>第3週（12/15–22）</b><br>目録整形と応募文書の完成</li>
+      </ul>
+    </div>
+    <div class="time-box">
+      <h3>📮 毎日の定期便</h3>
+      <ul>
+        <li><b>07:25ごろ</b><br>サブちゃんとの交換日記の更新</li>
+        <li><b>08:06ごろ</b><br>サブちゃんへのお手紙</li>
+        <li><b>08:41ごろ</b><br>ご当地ソングのプレイリスト作り</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section class="table-wrap">
   <h2>🧩 実装まとめ（repo ごと）</h2>
