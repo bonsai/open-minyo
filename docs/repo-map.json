@@ -121,5 +121,19 @@
   "split_rule": "切り分けの物差しはデプロイ。リリース・デプロイするもの（アプリ・公開物）は独立 repo にし、育てる過程のもの（研究・素材・実験）はモノレポ neo-minyo-land に置く。過程のものを分けると散乱のほうが勝つ。",
   "no_code_copy": "repo をまたいでコードをコピーしない（二重更新をしない）。共有は契約（データ形式と参照形式）だけ。同じ処理が要る場合は片方が正本を持ち、もう片方はその出力（データ）を使う。",
   "window": "窓口は Muse だけにし、台帳（repo-map と contents.md）の最新化は Muse が担う。diff は GitHub で常に見える状態にする。"
- }
+ },
+ "projects": [
+  {
+   "name": "民謡フリーペーパー",
+   "type": "出版（新企画）",
+   "repo": "（未定 ― 当面はハブで企画、発行時に bonsai/min-yoh-abc か専用repo）",
+   "note": "民謡のフリーペーパー。2026-12-01 企画追加"
+  },
+  {
+   "name": "名曲じゃんけん ― ご当地ソングdig",
+   "type": "DJの遊び／選曲ゲーム",
+   "repo": "bonsai/zenkoku-seiha",
+   "note": "都道府県の知られざるご当地ソングをdig（発掘）する選曲ゲーム。データベースは bonsai/zenkoku-seiha の prefectures/<県>/songs.json（ご当地ソングDB）と毎朝のプレイリスト作り（gotouchi-song-daily）で構築していく"
+  }
+ ]
 }
