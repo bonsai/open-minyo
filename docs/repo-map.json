@@ -1,0 +1,113 @@
+{
+ "version": 1,
+ "updated": "2026-12-01",
+ "about": "オープン民謡プロジェクトの登録簿と共有契約の正本（2026-12-01 に bonsai/neo-minyo-land から bonsai/open-minyo へ移転）。疎結合：repo同士はコードをimportせず、契約とリンクだけでつながる。",
+ "contract": {
+  "principles": [
+   "コードは import し合わない。サブモジュール化もしない。共有するのは契約（キーと形式の取り決め）とリンクだけ。",
+   "都道府県キー：JISコード（JIS X 0401、2桁ゼロ詰め文字列）＋都道府県名。repo内のファイル名・ID接頭辞は各repoの既存流儀（ローマ字スラッグ）を変えず、対応は repo-map の prefectures 表で引く。",
+   "相互参照の形式：『<repo名>:<そのrepo内のIDまたはパス>』。例：kaidou-minyou:wakayama-kushimoto、zenkoku-seiha:bone/kainan-kouta、min-yoh-abc:zine/zine-data.json。IDの命名は各repoに委ね、他repoは押し付けない。",
+   "ボーンデータの正本は zenkoku-seiha の bone/<曲スラッグ>/poses.json。形式定義（関節13点・bones・座標系）は poses.json 自身が持ち、他repoは参照のみで複製しない。",
+   "データ形式を変えたrepoは自repo内で版を管理し、ハブの repo-map の該当行を更新する。"
+  ],
+  "prefecture_key": {
+   "jis_code": "JIS X 0401 の2桁ゼロ詰め文字列",
+   "name": "都道府県名"
+  },
+  "cross_reference_format": "<repo名>:<そのrepo内のIDまたはパス>",
+  "bone_data": {
+   "canonical": "bonsai/zenkoku-seiha の bone/<曲スラッグ>/poses.json",
+   "spec": "poses.json 内の joints / bones / coordinate_system が形式定義"
+  }
+ },
+ "prefectures": [
+  {
+   "jis": "01",
+   "name": "北海道",
+   "kaidou_file": null,
+   "zenkoku_dir": "hokkaido"
+  },
+  {
+   "jis": "23",
+   "name": "愛知県",
+   "kaidou_file": null,
+   "zenkoku_dir": "aichi"
+  },
+  {
+   "jis": "24",
+   "name": "三重県",
+   "kaidou_file": "mie.json",
+   "zenkoku_dir": null
+  },
+  {
+   "jis": "27",
+   "name": "大阪府",
+   "kaidou_file": "osaka.json",
+   "zenkoku_dir": "osaka"
+  },
+  {
+   "jis": "29",
+   "name": "奈良県",
+   "kaidou_file": "nara.json",
+   "zenkoku_dir": "nara"
+  },
+  {
+   "jis": "30",
+   "name": "和歌山県",
+   "kaidou_file": "wakayama.json",
+   "zenkoku_dir": "wakayama"
+  },
+  {
+   "jis": "36",
+   "name": "徳島県",
+   "kaidou_file": "tokushima.json",
+   "zenkoku_dir": null
+  }
+ ],
+ "repos": [
+  {
+   "repo": "bonsai/open-minyo",
+   "role": "ハブ ― 計画・設計・登録簿",
+   "note": "民謡の歌と踊り（民謡・民踊・民舞、盆踊り、祭り）のオープンデータ基盤。地域課題は後継者不足。UI/UXはポップ",
+   "url": "https://github.com/bonsai/open-minyo"
+  },
+  {
+   "repo": "bonsai/neo-minyo-land",
+   "url": "https://github.com/bonsai/neo-minyo-land",
+   "role": "デプロイ特化 ― ツールと公開物の実働置き場",
+   "public_data": "docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・研究ドキュメント群）",
+   "contents": "docs/contents.md",
+   "note": "登録簿は bonsai/open-minyo の docs/repo-map.json へ移転。モノレポ目録は docs/contents.md"
+  },
+  {
+   "repo": "bonsai/kaidou-minyou",
+   "url": "https://github.com/bonsai/kaidou-minyou",
+   "role": "場所 ― 民謡スポットと街道ルートのデータ、民謡レーダー（位置ゲーム）アプリ",
+   "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）"
+  },
+  {
+   "repo": "bonsai/zenkoku-seiha",
+   "url": "https://github.com/bonsai/zenkoku-seiha",
+   "role": "曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ",
+   "public_data": "prefectures/<県スラッグ>/songs.json（tracks）、bone/<曲スラッグ>/poses.json（ボーンデータ）"
+  },
+  {
+   "repo": "bonsai/min-yoh-abc",
+   "url": "https://github.com/bonsai/min-yoh-abc",
+   "role": "出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本）",
+   "public_data": "zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿）"
+  },
+  {
+   "repo": "bonsai/minyo-radar",
+   "role": "アプリ ― 民謡レーダー本体",
+   "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する",
+   "url": "https://github.com/bonsai/minyo-radar"
+  }
+ ],
+ "canon_policy": {
+  "principle": "正本は repo 単位ではなく、ものごと単位で1つ。どの repo が何の正本かは、この repo-map が台帳として持つ。",
+  "split_rule": "切り分けの物差しはデプロイ。リリース・デプロイするもの（アプリ・公開物）は独立 repo にし、育てる過程のもの（研究・素材・実験）はモノレポ neo-minyo-land に置く。過程のものを分けると散乱のほうが勝つ。",
+  "no_code_copy": "repo をまたいでコードをコピーしない（二重更新をしない）。共有は契約（データ形式と参照形式）だけ。同じ処理が要る場合は片方が正本を持ち、もう片方はその出力（データ）を使う。",
+  "window": "窓口は Muse だけにし、台帳（repo-map と contents.md）の最新化は Muse が担う。diff は GitHub で常に見える状態にする。"
+ }
+}
