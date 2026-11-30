@@ -23,6 +23,8 @@
 ## この repo の役割（ハブ）
 計画・設計・登録簿の正本はここに置きます。実データやアプリは専門の repo に置き、ここからマップ（repo-map）でつなぎます。
 
+- 提案書：docs/proposal.md（正本。html / pdf は書き出し）
+- プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
 - アクションプラン：docs/action-plan.md
 - 進行ログ：docs/progress.md
