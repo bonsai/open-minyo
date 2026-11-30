@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>進行ボード ― オープン民謡</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+    background: linear-gradient(160deg, #fff7e6 0%, #ffeef5 55%, #eaf6ff 100%);
+    color: #33302b;
+    padding: 24px 16px 48px;
+    min-height: 100vh;
+  }
+  header { max-width: 1200px; margin: 0 auto 20px; text-align: center; }
+  header .kicker {
+    display: inline-block; background: #ff8a3d; color: #fff; font-weight: 700;
+    padding: 4px 14px; border-radius: 999px; font-size: 13px; letter-spacing: .08em;
+  }
+  header h1 { font-size: clamp(26px, 5vw, 40px); margin: 12px 0 6px; color: #d35400; }
+  header .sub { font-size: 15px; color: #7a6a58; }
+  header .catch { font-size: 18px; font-weight: 700; color: #e91e63; margin-top: 8px; }
+  header .meta { font-size: 12px; color: #9a8a76; margin-top: 10px; line-height: 1.7; }
+  .board {
+    max-width: 1200px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  }
+  @media (max-width: 860px) { .board { grid-template-columns: 1fr; } }
+  .col { border-radius: 18px; padding: 16px 14px 10px; }
+  .col.done  { background: #e8f8ee; border: 3px solid #4caf7d; }
+  .col.doing { background: #fff6da; border: 3px solid #f2b705; }
+  .col.todo  { background: #eaf1ff; border: 3px solid #5b8def; }
+  .col h2 { font-size: 20px; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+  .col h2 .count {
+    font-size: 13px; background: #33302b; color: #fff; border-radius: 999px; padding: 2px 10px;
+  }
+  .card {
+    background: #fff; border-radius: 12px; padding: 12px 14px; margin-bottom: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.08); line-height: 1.6; font-size: 14px;
+  }
+  .card b { display: block; font-size: 15px; margin-bottom: 2px; }
+  .card .repo {
+    display: inline-block; margin-top: 6px; font-size: 12px; font-weight: 700;
+    background: #f3ece2; color: #8a6d3b; border-radius: 6px; padding: 1px 8px;
+  }
+  section.table-wrap { max-width: 1200px; margin: 28px auto 0; }
+  section.table-wrap h2 { font-size: 20px; color: #d35400; margin-bottom: 10px; text-align: center; }
+  table {
+    width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px;
+    overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,.08); font-size: 14px;
+  }
+  th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #f0e6d8; line-height: 1.6; }
+  th { background: #ff8a3d; color: #fff; }
+  tr:last-child td { border-bottom: none; }
+  td.repo { font-weight: 700; white-space: nowrap; }
+  footer { max-width: 1200px; margin: 24px auto 0; text-align: center; font-size: 12px; color: #9a8a76; line-height: 1.8; }
+</style>
+</head>
+<body>
+<header>
+  <span class="kicker">OPEN-MINYO BOARD</span>
+  <h1>🎵 進行ボード ― オープン民謡</h1>
+  <p class="sub">副題 ― オープンミンヨウコトハジメ</p>
+  <p class="catch">盆からボーン、ボーンから盆。</p>
+  <p class="meta">
+    正本は GitHub（bonsai/open-minyo の docs/board.md）。この HTML は同じ内容の書き出しです。<br>
+    各リストは最大7件まで。デプロイは将来 Cloudflare を予定しています。／ 更新：2026-12-01
+  </p>
+</header>
+
+<div class="board">
+  <div class="col done">
+    <h2>✅ できたこと <span class="count">7</span></h2>
+    <div class="card"><b>ボーン化2曲＋3段階動画</b>海南小唄17手順・海南音頭20手順を紙の振付図からボーンデータ化。「紙→ボーン→アバター→キャラクター」の3段階動画も完成。<span class="repo">bonsai/zenkoku-seiha の bone/</span></div>
+    <div class="card"><b>5県の曲リストと音源収集</b>和歌山・愛知・大阪・北海道・奈良、各県10曲以上のリストと音源を収集中。<span class="repo">bonsai/zenkoku-seiha の prefectures/</span></div>
+    <div class="card"><b>repo 再編</b>ハブ bonsai/open-minyo、民謡レーダー分離 bonsai/minyo-radar、協力者 bonsai/open-minyo-collaborators を新設し、自治体基盤 bonsai/1919 を登録簿に接続。</div>
+    <div class="card"><b>提案資料とプレゼン資料</b>md を正本に PDF まで作成。※プレゼン内容は作業仮説として置き、進行にあわせて更新する。<span class="repo">bonsai/open-minyo の docs/proposal、docs/slides</span></div>
+    <div class="card"><b>サブちゃん説明資料と共有フォルダ</b>A4・4枚の説明資料を作成し、共有資料を Dropbox に集約。<span class="repo">Dropbox /SUB/オープン民謡/</span></div>
+    <div class="card"><b>自治体アンケートの設計</b>質問12問の設計と、AIチャット形式の UI/UX 提案＋触れるモック。<span class="repo">bonsai/open-minyo の docs/survey-design.md、docs/survey-uiux.md、docs/survey-prototype.html</span></div>
+    <div class="card"><b>交換日記と進行ログの運用開始</b>開発履歴を交換日記の形で残し、進行は進行ログに記録。<span class="repo">bonsai/open-minyo の docs/dev-diary.md、docs/progress.md</span></div>
+  </div>
+
+  <div class="col doing">
+    <h2>🔥 進行中 <span class="count">2</span></h2>
+    <div class="card"><b>Blender＋three-vrm でアバターの段を作り直し中</b>ボーンデータからアバターが踊る段を、本格的な3Dで作り直している。</div>
+    <div class="card"><b>ご当地ソングの毎朝プレイリスト</b>名曲じゃんけん（ご当地ソング dig）の蓄積として、1日1県ずつ作成中。</div>
+  </div>
+
+  <div class="col todo">
+    <h2>📌 やるべきこと <span class="count">7</span></h2>
+    <div class="card"><b>名義後援の依頼を送る</b>候補：民謡協会・岸野さん・中西レモンさん・民謡クルセイダーズ（誰から始めるか判断待ち）。</div>
+    <div class="card"><b>和歌山の現地調査</b>海南市の窓口から当たる。窓口情報は bonsai/1919 へ追記していく。</div>
+    <div class="card"><b>UDC事務局への質問を送る</b>下書き完成、確認待ち。<span class="repo">bonsai/open-minyo の docs/udc-secretariat-question.md</span></div>
+    <div class="card"><b>奈良担当を竹村千夏さんに依頼する</b>協力者 repo に登録済み、依頼はこれから。</div>
+    <div class="card"><b>アンケートの実装</b>専用 repo を作って実装し、将来 Cloudflare へデプロイする。</div>
+    <div class="card"><b>海南音頭の「要確認」箇所を現地で確認する</b>判読できなかった箇所を、資料の持ち主や現地で確かめる。</div>
+    <div class="card"><b>民謡フリーペーパーの企画を具体化する</b>新企画。形を決めていく。</div>
+  </div>
+</div>
+
+<section class="table-wrap">
+  <h2>🧩 実装まとめ（repo ごと）</h2>
+  <table>
+    <tr><th>repo</th><th>実装済みの内容</th></tr>
+    <tr><td class="repo">bonsai/open-minyo</td><td>計画・資料・登録簿（進行管理のハブ）</td></tr>
+    <tr><td class="repo">bonsai/zenkoku-seiha</td><td>曲リスト・音源・ボーンデータ・動画（曲と動き）</td></tr>
+    <tr><td class="repo">bonsai/minyo-radar</td><td>民謡レーダーアプリ本体</td></tr>
+    <tr><td class="repo">bonsai/kaidou-minyou</td><td>街道・スポットのデータ</td></tr>
+    <tr><td class="repo">bonsai/1919</td><td>自治体データ基盤（自治体・地域通信簿）</td></tr>
+    <tr><td class="repo">bonsai/open-minyo-collaborators</td><td>協力者データの枠組み（団体・個人の2層）</td></tr>
+    <tr><td class="repo">bonsai/min-yoh-abc</td><td>出版（ZINE MIN'YO ABC の monorepo）</td></tr>
+    <tr><td class="repo">bonsai/neo-minyo-land</td><td>デプロイ特化（ツールと公開物の実働置き場）</td></tr>
+  </table>
+</section>
+
+<footer>
+  オープン民謡 ― オープンミンヨウコトハジメ／正本：bonsai/open-minyo の docs/board.md
+</footer>
+</body>
+</html>
