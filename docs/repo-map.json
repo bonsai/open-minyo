@@ -99,9 +99,10 @@
   },
   {
    "repo": "bonsai/minyo-radar",
-   "role": "アプリ ― 民謡レーダー本体。スカウターは 2026-12-03 に街道民謡（bonsai/kaidou-minyou）の「音声ナビ」として統合された（minyo-radar 側の scouter.html は残置）",
-   "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する。呼称の変遷：当初は街道民謡／民謡レーダー／スカウターを峻別したが、2026-12-03 の方針転換でスカウターは街道民謡の「音声ナビ」（kaidou-minyou:voice-navi.html）として統合された。コンセプト（2026-12-03 本人定義）：全国展開のアプリで、①盆踊りにたどり着く ②踊りを記録する（ボーンデータ化・UGC） ③踊りを復活させる ④踊りを流通させる、の4つをやり、手段は3Dアバター（VRM等）。UIは音声UI（音と読み上げ）を正としGUIは持たない（ボイスナビと同じ考え方を全国版に適用）。オープン民謡の配下",
-   "url": "https://github.com/bonsai/minyo-radar"
+   "role": "アプリ ― 民謡レーダー本体（公式）。メインはレーダー表示のアプリ（app.html）",
+   "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する。コンセプト（2026-12-03 本人定義）：全国展開のアプリで、①盆踊りにたどり着く ②踊りを記録する（ボーンデータ化・UGC） ③踊りを復活させる ④踊りを流通させる、の4つをやり、手段は3Dアバター（VRM等）。2026-12-03 に公式化：公式ページ（GitHub Pages）を開設し、レーダー15秒ナレーション動画と紹介動画30秒を組み込んだ。同日、音声とレーダーの完全分離が確定し、音声ナビは bonsai/kaidou-minyou 側に repo ごと分離（この repo に音声UIは混ぜない）。オープン民謡の配下",
+   "url": "https://github.com/bonsai/minyo-radar",
+   "pages": "https://bonsai.github.io/minyo-radar/"
   },
   {
    "repo": "bonsai/1919",

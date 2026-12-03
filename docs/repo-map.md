@@ -1,14 +1,16 @@
-# 民謡4repo 登録簿（repo-map）
+# 民謡 repo 登録簿（repo-map）
 
-4つのrepoは疎結合でつながる。コードはimportし合わず、共有するのはこの契約とリンクだけ。
+各repoは疎結合でつながる。コードはimportし合わず、共有するのはこの契約とリンクだけ。
 この文書と `repo-map.json` が登録簿と共有契約の正本。各repoの `RELATED.md` / `related.json` はここを参照する。
 
 ## 役割分担
 
 | repo | 役割 | 公開データの所在 |
 |---|---|---|
-| [bonsai/neo-minyo-land](https://github.com/bonsai/neo-minyo-land) | ハブ ― 民謡全体の台帳・アプリ群・研究。4repoの登録簿（repo-map）と共有契約の正本置き場 | docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・研究ドキュメント群） |
-| [bonsai/kaidou-minyou](https://github.com/bonsai/kaidou-minyou) | 場所 ― 民謡スポットと街道ルートのデータ、民謡レーダー（位置ゲーム）アプリ | data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes） |
+| [bonsai/open-minyo](https://github.com/bonsai/open-minyo) | ハブ ― 計画・設計・登録簿（この repo）。登録簿と共有契約の正本置き場 | docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・設計ドキュメント群） |
+| [bonsai/neo-minyo-land](https://github.com/bonsai/neo-minyo-land) | デプロイ特化 ― ツールと公開物の実働置き場 | docs/contents.md（モノレポ目録） |
+| [bonsai/kaidou-minyou](https://github.com/bonsai/kaidou-minyou) | 場所 ― 民謡スポットと街道ルートのデータ（データの正本）、音声ナビ | data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes） |
+| [bonsai/minyo-radar](https://github.com/bonsai/minyo-radar) | アプリ ― 民謡レーダー本体（公式）。レーダー表示のアプリ | 公式ページ https://bonsai.github.io/minyo-radar/ 、アプリはスポットデータを kaidou-minyou の data/*.json 参照 |
 | [bonsai/zenkoku-seiha](https://github.com/bonsai/zenkoku-seiha) | 曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ | prefectures/<県スラッグ>/songs.json（tracks）、bone/<曲スラッグ>/poses.json（ボーンデータ） |
 | [bonsai/min-yoh-abc](https://github.com/bonsai/min-yoh-abc) | 出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本） | zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿） |
 

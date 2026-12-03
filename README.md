@@ -40,7 +40,7 @@
 |---|---|
 | bonsai/open-minyo | ハブ ― 計画・設計・登録簿（この repo） |
 | bonsai/neo-minyo-land | デプロイ特化 ― ツールと公開物の実働置き場 |
-| bonsai/minyo-radar | アプリ ― 民謡レーダー |
+| bonsai/minyo-radar | アプリ ― 民謡レーダー（公式ページ：https://bonsai.github.io/minyo-radar/ ） |
 | bonsai/kaidou-minyou | 場所 ― 街道・スポットデータ |
 | bonsai/zenkoku-seiha | 曲と動き ― プレイリスト・音源・ボーンデータ |
 | bonsai/min-yoh-abc | 出版 ― ZINE MIN'YO ABC |
