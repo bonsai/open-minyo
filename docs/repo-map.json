@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "about": "オープン民謡プロジェクトの登録簿と共有契約の正本（2026-12-01 に bonsai/neo-minyo-land から bonsai/open-minyo へ移転）。疎結合：repo同士はコードをimportせず、契約とリンクだけでつながる。",
  "contract": {
   "principles": [
@@ -82,7 +82,7 @@
   {
    "repo": "bonsai/kaidou-minyou",
    "url": "https://github.com/bonsai/kaidou-minyou",
-   "role": "場所 ― 民謡スポットと街道ルートのデータ（データの正本）。アプリ本体は持たない（レーダーアプリは bonsai/minyo-radar）",
+   "role": "場所 ― 民謡スポットと街道ルートのデータ（データの正本）。スカウターを「音声ナビ」として統合（voice-navi.html、2026-12-03。奈良データを主対象）。レーダーアプリ本体は bonsai/minyo-radar",
    "public_data": "data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes）"
   },
   {
@@ -99,8 +99,8 @@
   },
   {
    "repo": "bonsai/minyo-radar",
-   "role": "アプリ ― 民謡レーダー本体（独立ページ「スカウター（音のみナビ）」を含む。スカウターの呼称に「街道民謡」は含めない）",
-   "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する。呼称の峻別：街道民謡（kaidou-minyou）＝スポットデータのプロジェクト／民謡レーダー（minyo-radar）＝アプリ本体／スカウター＝minyo-radar 内の独立ページ",
+   "role": "アプリ ― 民謡レーダー本体。スカウターは 2026-12-03 に街道民謡（bonsai/kaidou-minyou）の「音声ナビ」として統合された（minyo-radar 側の scouter.html は残置）",
+   "note": "2026-12-01 に bonsai/kaidou-minyou から分離。スポットデータは複製せず kaidou-minyou の data/*.json を参照する。呼称の変遷：当初は街道民謡／民謡レーダー／スカウターを峻別したが、2026-12-03 の方針転換でスカウターは街道民謡の「音声ナビ」（kaidou-minyou:voice-navi.html）として統合された",
    "url": "https://github.com/bonsai/minyo-radar"
   },
   {
