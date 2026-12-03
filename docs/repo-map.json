@@ -134,6 +134,12 @@
    "type": "DJの遊び／選曲ゲーム",
    "repo": "bonsai/zenkoku-seiha",
    "note": "都道府県の知られざるご当地ソングをdig（発掘）する選曲ゲーム。データベースは bonsai/zenkoku-seiha の prefectures/<県>/songs.json（ご当地ソングDB）と毎朝のプレイリスト作り（gotouchi-song-daily）で構築していく"
+  },
+  {
+   "name": "サイケ民謡",
+   "type": "映像作品（グラフィック生成）",
+   "repo": "bonsai/open-minyo",
+   "note": "サブちゃん関連の作品。民謡のボーンデータ（bonsai/zenkoku-seiha の海南小唄・海南音頭の poses.json）から生成したグラフィックのみの映像（30秒・縦型・無音）。写真・人物画像は使わない。置き場は works/psyche-minyo/（本編 psyche-from-data.mp4、サムネイル、生成スクリプト）。2026-12-03 制作・登録"
   }
  ]
 }
