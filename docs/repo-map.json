@@ -138,8 +138,8 @@
   {
    "name": "サイケ民謡",
    "type": "映像作品（グラフィック生成）",
-   "repo": "bonsai/psyche-minyo",
-   "note": "サブちゃん関連の作品。民謡のボーンデータ（bonsai/zenkoku-seiha の海南小唄・海南音頭の poses.json）から生成したグラフィックのみの映像（30秒・縦型・無音）。写真・人物画像は使わない。2026-12-03 に独立 repo bonsai/psyche-minyo（オープン民謡の配下）へ分離。置き場は bonsai/psyche-minyo（本編 psyche-from-data.mp4、モーフィング版 morph_psyche.mp4、サムネイル、生成スクリプト、LIFF対応の再生ページ index.html）。公開は GitHub Pages https://bonsai.github.io/psyche-minyo/ 。open-minyo 側の works/psyche-minyo/ にも当面コピーを残す。2026-12-03 制作・登録"
+   "repo": "bonsai/open-minyo",
+   "note": "サブちゃん関連の作品。民謡のボーンデータ（bonsai/zenkoku-seiha の海南小唄・海南音頭の poses.json）から生成したグラフィックのみの映像（30秒・縦型・無音）。写真・人物画像は使わない。置き場は bonsai/open-minyo の works/psyche-minyo/（本編 psyche-from-data.mp4、サムネイル、生成スクリプト）。2026-12-03 制作・登録。注意：コスプレ由来の素材（サブちゃんのコスプレ写真から作ったモーフィング動画など）は公開禁止。public な repo や Pages 等の公開の場へ置かないこと"
   }
  ]
 }
