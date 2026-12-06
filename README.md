@@ -44,6 +44,7 @@
 | bonsai/kaidou-minyou | 場所 ― 街道・スポットデータ |
 | bonsai/zenkoku-seiha | 曲と動き ― プレイリスト・音源・ボーンデータ |
 | bonsai/min-yoh-abc | 出版 ― ZINE MIN'YO ABC |
+| bonsai/azemichi | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る、private。フォルダ構成は Box が正） |
 
 自治体の評価基盤は bonsai/neo-minyo-land の docs/SCORECARD.md（自治体の成績表）と連結します。
 

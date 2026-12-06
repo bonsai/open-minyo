@@ -13,6 +13,7 @@
 | [bonsai/minyo-radar](https://github.com/bonsai/minyo-radar) | アプリ ― 民謡レーダー本体（公式）。レーダー表示のアプリ | 公式ページ https://bonsai.github.io/minyo-radar/ 、アプリはスポットデータを kaidou-minyou の data/*.json 参照 |
 | [bonsai/zenkoku-seiha](https://github.com/bonsai/zenkoku-seiha) | 曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ | prefectures/<県スラッグ>/songs.json（tracks）、bone/<曲スラッグ>/poses.json（ボーンデータ） |
 | [bonsai/min-yoh-abc](https://github.com/bonsai/min-yoh-abc) | 出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本） | zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿） |
+| [bonsai/azemichi](https://github.com/bonsai/azemichi) | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private、旧 bonsai/takarabune から改題・改名） | winter/manuscript.json（冬号原稿）、winter/paper.svg、spring/（春号）、editor/azemichi-editor.html。フォルダ構成は Box が正（Box azemichi/ に md/svg/pdf/png、PDF は途中ファイルも常備） |
 
 ## 共有契約（最小限）
 
