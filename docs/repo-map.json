@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "about": "オープン民謡プロジェクトの登録簿と共有契約の正本（2026-12-01 に bonsai/neo-minyo-land から bonsai/open-minyo へ移転）。疎結合：repo同士はコードをimportせず、契約とリンクだけでつながる。オープン民謡（bonsai/open-minyo）が全体のハブ（傘）であり、この登録簿に載る repo・プロジェクト（街道民謡、民謡レーダー、全国制覇、サイケ民謡 等）はすべてその配下にある。",
  "contract": {
   "principles": [
@@ -75,7 +75,7 @@
    "repo": "bonsai/neo-minyo-land",
    "url": "https://github.com/bonsai/neo-minyo-land",
    "role": "デプロイ特化 ― ツールと公開物の実働置き場",
-   "public_data": "docs/repo-map.json（登録簿＋契約の正本）、docs/（企画・研究ドキュメント群）",
+   "public_data": "docs/contents.md（モノレポ目録）、docs/（企画・研究ドキュメント群）。登録簿の正本は bonsai/open-minyo の docs/repo-map.json",
    "contents": "docs/contents.md",
    "note": "登録簿は bonsai/open-minyo の docs/repo-map.json へ移転。モノレポ目録は docs/contents.md"
   },
@@ -101,8 +101,8 @@
    "repo": "bonsai/azemichi",
    "url": "https://github.com/bonsai/azemichi",
    "role": "出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private）。旧 bonsai/takarabune から改題・改名（2026-12-06）",
-   "public_data": "winter/manuscript.json（冬号原稿）、winter/paper.svg、spring/（春号）、editor/azemichi-editor.html、winter/receiptline/azemichi-winter.rl",
-   "note": "フォルダ構成は Box が正（2026-12-06 本人変更）。Box azemichi/（a0=冬号、a1=次号枠）に md/svg/pdf/png を置き、PDF は途中ファイルも常備する。GH はテキスト層・目録・生成スクリプトの写し。T0冬号 2026-12-12 発行予定、全5号 T0〜T4。宝船 bonsai/takarabune（民謡を遊ぶ、新規zine）とは別ブランド"
+   "public_data": "a00/manuscript.json（T0冬号原稿正本）、a00/paper.svg、a00/azemichi-winter.md、a00/receiptline/、editor/azemichi-editor.html",
+   "note": "T0は a00/ が唯一の正本（2026-12-07に旧a0/a00マージ）。実物は Dropbox /azemichi/a00/（Box azemichi は2026-12-07削除済み）。T0冬号 2026-12-12 発行予定、全5号 T0〜T4。宝船 bonsai/takarabune（民謡を遊ぶ、新規zine）とは別ブランド"
   },
   {
    "repo": "bonsai/minyo-radar",
@@ -122,6 +122,21 @@
    "role": "協力者データ ― 団体・個人の2層",
    "note": "2026-12-01 新設（private）。bonsai/1919 の構成を真似た協力者マスター",
    "url": "https://github.com/bonsai/open-minyo-collaborators"
+  },
+  {
+   "repo": "bonsai/takarabune",
+   "url": "https://github.com/bonsai/takarabune",
+   "role": "出版 ― 宝船 takarabune（民謡を遊ぶ）新規zineの正本（private）。畦道 azemichi（民謡を掘る）とは別ブランド"
+  },
+  {
+   "repo": "bonsai/minyou-de-yoisho",
+   "url": "https://github.com/bonsai/minyou-de-yoisho",
+   "role": "聞く ― ポッドキャスト「民謡でよいしょー」案件の正本（private）。proposal.md が企画書md正本"
+  },
+  {
+   "repo": "bonsai/psyche-effect",
+   "url": "https://github.com/bonsai/psyche-effect",
+   "role": "見る ― サイケ民謡（民謡データからのグラフィック映像）と動画エフェクト"
   }
  ],
  "canon_policy": {
@@ -153,7 +168,7 @@
    "name": "レシート民謡ジン 畦道 azemichi",
    "type": "出版（季刊ジン）",
    "repo": "bonsai/azemichi",
-   "note": "四季に一枚、全5号 T0冬〜T4冬。A3横1枚・7帯を点線で切ってつなぐ絵巻形式。フォルダ構成は Box が正、GH はテキスト層の写し。2026-12-06 登録"
+   "note": "四季に一枚、全5号 T0冬〜T4冬。A3横1枚・7帯を点線で切ってつなぐ絵巻形式。T0正本は a00/、実物は Dropbox /azemichi/a00/。2026-12-06 登録、2026-12-07 現行化"
   }
  ]
 }

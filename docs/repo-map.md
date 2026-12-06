@@ -12,8 +12,13 @@
 | [bonsai/kaidou-minyou](https://github.com/bonsai/kaidou-minyou) | 場所 ― 民謡スポットと街道ルートのデータ（データの正本）、音声ナビ | data/<県スラッグ>.json（spots: id/lat/lng/coord_accuracy、routes） |
 | [bonsai/minyo-radar](https://github.com/bonsai/minyo-radar) | アプリ ― 民謡レーダー本体（公式）。レーダー表示のアプリ | 公式ページ https://bonsai.github.io/minyo-radar/ 、アプリはスポットデータを kaidou-minyou の data/*.json 参照 |
 | [bonsai/zenkoku-seiha](https://github.com/bonsai/zenkoku-seiha) | 曲と動き ― 県ごとの民謡プレイリスト・音源、紙の振付図から起こすボーンデータ | prefectures/<県スラッグ>/songs.json（tracks）、bone/<曲スラッグ>/poses.json（ボーンデータ） |
+| [bonsai/1919](https://github.com/bonsai/1919) | 自治体データ基盤 ― 自治体・地域通信簿 | 自治体マスター |
+| [bonsai/open-minyo-collaborators](https://github.com/bonsai/open-minyo-collaborators) | 協力者データ（private） | 団体・個人の2層 |
+| [bonsai/takarabune](https://github.com/bonsai/takarabune) | 出版 ― 宝船（民謡を遊ぶ、private） | proposal.md |
+| [bonsai/minyou-de-yoisho](https://github.com/bonsai/minyou-de-yoisho) | 聞く ― ポッドキャスト「民謡でよいしょー」（private） | proposal.md |
+| [bonsai/psyche-effect](https://github.com/bonsai/psyche-effect) | 見る ― サイケ民謡・動画エフェクト | works/psyche-minyo/ |
 | [bonsai/min-yoh-abc](https://github.com/bonsai/min-yoh-abc) | 出版 ― ZINE MIN'YO ABC 本誌・号外レシート・教材コンテンツの monorepo（正本） | zine/zine-data.json（本誌データ）、receipt/（号外）、content/（教材・原稿） |
-| [bonsai/azemichi](https://github.com/bonsai/azemichi) | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private、旧 bonsai/takarabune から改題・改名） | winter/manuscript.json（冬号原稿）、winter/paper.svg、spring/（春号）、editor/azemichi-editor.html。フォルダ構成は Box が正（Box azemichi/ に md/svg/pdf/png、PDF は途中ファイルも常備） |
+| [bonsai/azemichi](https://github.com/bonsai/azemichi) | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る）の正本（private、旧 bonsai/takarabune から改題・改名） | a00/manuscript.json（T0原稿正本）、a00/paper.svg、a00/azemichi-winter.md。実物は Dropbox /azemichi/a00/ |
 
 ## 共有契約（最小限）
 

@@ -26,6 +26,7 @@
 - 提案書：docs/proposal.md（正本。html / pdf は書き出し）
 - プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
+- 内部構造：docs/structure-clusters-2026-12-07.md（クラスタリング目録、機械可読は同名 .jsonl）
 - 作戦：docs/strategy.md（目的・段取り・時間割・並行トラック・弱みの正本）
 - 成果物タイムライン：docs/timeline.md（全成果物を1本の時間軸に並べた索引。検索できる書き出しは docs/timeline.html）
 - アクションプラン：docs/action-plan.md
@@ -44,7 +45,11 @@
 | bonsai/kaidou-minyou | 場所 ― 街道・スポットデータ |
 | bonsai/zenkoku-seiha | 曲と動き ― プレイリスト・音源・ボーンデータ |
 | bonsai/min-yoh-abc | 出版 ― ZINE MIN'YO ABC |
-| bonsai/azemichi | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る、private。フォルダ構成は Box が正） |
+| bonsai/azemichi | 出版 ― レシート民謡ジン『畦道 azemichi』（民謡を掘る、private。T0正本 a00/、実物 Dropbox /azemichi/a00/） |
+
+| bonsai/takarabune | 出版 ― 宝船（民謡を遊ぶ、private） |
+| bonsai/minyou-de-yoisho | 聞く ― ポッドキャスト「民謡でよいしょー」（private） |
+| bonsai/1919 | 自治体データ基盤 |
 
 自治体の評価基盤は bonsai/neo-minyo-land の docs/SCORECARD.md（自治体の成績表）と連結します。
 
