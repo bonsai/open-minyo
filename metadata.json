@@ -1,0 +1,1118 @@
+{
+  "files": [
+    {
+      "name": "generate_metadata.py",
+      "path": "generate_metadata.py",
+      "extension": ".py",
+      "category": "code"
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": ".COMMIT_EDITMSG.swp",
+      "path": ".git\\.COMMIT_EDITMSG.swp",
+      "extension": ".swp",
+      "category": "other"
+    },
+    {
+      "name": "COMMIT_EDITMSG",
+      "path": ".git\\COMMIT_EDITMSG",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "config",
+      "path": ".git\\config",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "description",
+      "path": ".git\\description",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "FETCH_HEAD",
+      "path": ".git\\FETCH_HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "HEAD",
+      "path": ".git\\HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "index",
+      "path": ".git\\index",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "kilo",
+      "path": ".git\\kilo",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "ORIG_HEAD",
+      "path": ".git\\ORIG_HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "REBASE_HEAD",
+      "path": ".git\\REBASE_HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "applypatch-msg.sample",
+      "path": ".git\\hooks\\applypatch-msg.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "commit-msg.sample",
+      "path": ".git\\hooks\\commit-msg.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "fsmonitor-watchman.sample",
+      "path": ".git\\hooks\\fsmonitor-watchman.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "post-update.sample",
+      "path": ".git\\hooks\\post-update.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-applypatch.sample",
+      "path": ".git\\hooks\\pre-applypatch.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-commit.sample",
+      "path": ".git\\hooks\\pre-commit.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-merge-commit.sample",
+      "path": ".git\\hooks\\pre-merge-commit.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-push.sample",
+      "path": ".git\\hooks\\pre-push.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-rebase.sample",
+      "path": ".git\\hooks\\pre-rebase.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "pre-receive.sample",
+      "path": ".git\\hooks\\pre-receive.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "prepare-commit-msg.sample",
+      "path": ".git\\hooks\\prepare-commit-msg.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "push-to-checkout.sample",
+      "path": ".git\\hooks\\push-to-checkout.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "sendemail-validate.sample",
+      "path": ".git\\hooks\\sendemail-validate.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "update.sample",
+      "path": ".git\\hooks\\update.sample",
+      "extension": ".sample",
+      "category": "other"
+    },
+    {
+      "name": "exclude",
+      "path": ".git\\info\\exclude",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "HEAD",
+      "path": ".git\\logs\\HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "master",
+      "path": ".git\\logs\\refs\\heads\\master",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "HEAD",
+      "path": ".git\\logs\\refs\\remotes\\origin\\HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "main",
+      "path": ".git\\logs\\refs\\remotes\\origin\\main",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "b8b09081b8bd3c1d9d62f9c4745ad137979ca1",
+      "path": ".git\\objects\\00\\b8b09081b8bd3c1d9d62f9c4745ad137979ca1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "55f186e916db02d24dc9084ae8048bc926a38d",
+      "path": ".git\\objects\\01\\55f186e916db02d24dc9084ae8048bc926a38d",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "d942302a9c93d96d8bdd0622174f0eb97f0f2f",
+      "path": ".git\\objects\\03\\d942302a9c93d96d8bdd0622174f0eb97f0f2f",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "c662f8ad936d6dc06c146b6cb8cd0924b3c3db",
+      "path": ".git\\objects\\06\\c662f8ad936d6dc06c146b6cb8cd0924b3c3db",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e37f9b59697fd2c6a6b3dbe5b42178d4134a06",
+      "path": ".git\\objects\\06\\e37f9b59697fd2c6a6b3dbe5b42178d4134a06",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "dedc9d0b843217cd581f94f933117a6019e7d1",
+      "path": ".git\\objects\\09\\dedc9d0b843217cd581f94f933117a6019e7d1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "dedafb8fcb4bc02806c3049f9376c7d65ee67a",
+      "path": ".git\\objects\\0d\\dedafb8fcb4bc02806c3049f9376c7d65ee67a",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "a520e7a11d5e9904eb82a5e56ebec1b9a26067",
+      "path": ".git\\objects\\10\\a520e7a11d5e9904eb82a5e56ebec1b9a26067",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "84c16597199c11aec7836dd37ccfb3ef6b3984",
+      "path": ".git\\objects\\14\\84c16597199c11aec7836dd37ccfb3ef6b3984",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "49e27bd94e1ff0e231caf26a1a8f6140ed3833",
+      "path": ".git\\objects\\18\\49e27bd94e1ff0e231caf26a1a8f6140ed3833",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "3836007ba9e2b6b8de8d9018ac4391335ea0e4",
+      "path": ".git\\objects\\1b\\3836007ba9e2b6b8de8d9018ac4391335ea0e4",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "8b624f4dd94349d895920725113c20e9a82ffc",
+      "path": ".git\\objects\\1b\\8b624f4dd94349d895920725113c20e9a82ffc",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "26d8bddcd5fc95ad28cc6667b1f48105f478de",
+      "path": ".git\\objects\\1e\\26d8bddcd5fc95ad28cc6667b1f48105f478de",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e3f32114fa205474d022a288b2cbe14d4497f9",
+      "path": ".git\\objects\\1e\\e3f32114fa205474d022a288b2cbe14d4497f9",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "692e74966e6d23ed67715b900ac65bacddb65e",
+      "path": ".git\\objects\\20\\692e74966e6d23ed67715b900ac65bacddb65e",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "631c7be39219107535e1d025d29df0fd5f58ae",
+      "path": ".git\\objects\\24\\631c7be39219107535e1d025d29df0fd5f58ae",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e200a6353502aaa38c6a4f596ed6a9dc123357",
+      "path": ".git\\objects\\25\\e200a6353502aaa38c6a4f596ed6a9dc123357",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "b596bfd3f5b51e6a9988ed7fcb296c47adf1df",
+      "path": ".git\\objects\\2b\\b596bfd3f5b51e6a9988ed7fcb296c47adf1df",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "4b4c3e342d7b00a066c2a4d64e1aa2e0fd92cd",
+      "path": ".git\\objects\\2c\\4b4c3e342d7b00a066c2a4d64e1aa2e0fd92cd",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "f9d87eaf91c8d70685aafe3cbcf2fb32053039",
+      "path": ".git\\objects\\33\\f9d87eaf91c8d70685aafe3cbcf2fb32053039",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "187d042de04d65d946583d91697b963d5453a5",
+      "path": ".git\\objects\\37\\187d042de04d65d946583d91697b963d5453a5",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "b8e2acf03eeebdede5ac8b4f454a4dddb50069",
+      "path": ".git\\objects\\3c\\b8e2acf03eeebdede5ac8b4f454a4dddb50069",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "482133c317604378e3f596dd34dec1c09a35c1",
+      "path": ".git\\objects\\3e\\482133c317604378e3f596dd34dec1c09a35c1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "1464dd0ac3c6e3b103b4729045d02cfc081eba",
+      "path": ".git\\objects\\41\\1464dd0ac3c6e3b103b4729045d02cfc081eba",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "f2cab7bcde606c01a7f0af75449f87e7f992a7",
+      "path": ".git\\objects\\42\\f2cab7bcde606c01a7f0af75449f87e7f992a7",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "58d982a714d7368d88e3c2995f8348b47cc587",
+      "path": ".git\\objects\\44\\58d982a714d7368d88e3c2995f8348b47cc587",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "95d03e7ac0df9fb103d1189cf73336cf7b6b88",
+      "path": ".git\\objects\\45\\95d03e7ac0df9fb103d1189cf73336cf7b6b88",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "d0b7ed3696829aec4cfa6ed7deb2a2bd093dd5",
+      "path": ".git\\objects\\45\\d0b7ed3696829aec4cfa6ed7deb2a2bd093dd5",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "fe90bd6c204167add89b4471654ed84b7cb212",
+      "path": ".git\\objects\\45\\fe90bd6c204167add89b4471654ed84b7cb212",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "035eca8d52ac22957d91cf35fddc92ba972101",
+      "path": ".git\\objects\\4f\\035eca8d52ac22957d91cf35fddc92ba972101",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "27b72d3a28784307ad6457c8a75686d3dbe4fa",
+      "path": ".git\\objects\\4f\\27b72d3a28784307ad6457c8a75686d3dbe4fa",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "dd5057a6712aeafab9b573adc26ed5a0bf9e79",
+      "path": ".git\\objects\\50\\dd5057a6712aeafab9b573adc26ed5a0bf9e79",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "b6edd09bd26602ef3f5a02a38b757dfc425fcc",
+      "path": ".git\\objects\\53\\b6edd09bd26602ef3f5a02a38b757dfc425fcc",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "ab4c646afe80db2166c23f923600ce2919de0d",
+      "path": ".git\\objects\\55\\ab4c646afe80db2166c23f923600ce2919de0d",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "13c7979b100346d84a3377a1d016f5e440c6e1",
+      "path": ".git\\objects\\56\\13c7979b100346d84a3377a1d016f5e440c6e1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e9c1de51f2c4cffe02e697b3ed14e66234784e",
+      "path": ".git\\objects\\56\\e9c1de51f2c4cffe02e697b3ed14e66234784e",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "940b64f0b6039a34d2fc4f55a7f5c6b2553ec8",
+      "path": ".git\\objects\\5c\\940b64f0b6039a34d2fc4f55a7f5c6b2553ec8",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "063e315a747715f5fc24a6f73b12fe37136d7f",
+      "path": ".git\\objects\\5d\\063e315a747715f5fc24a6f73b12fe37136d7f",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "749869a036b4d36c1fca1105b82ca4559f94fd",
+      "path": ".git\\objects\\61\\749869a036b4d36c1fca1105b82ca4559f94fd",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "1a671a997c524f303521959520174f0fca6956",
+      "path": ".git\\objects\\62\\1a671a997c524f303521959520174f0fca6956",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "5b2b37b2eb231130dbd7e3cd922b00db85b6bb",
+      "path": ".git\\objects\\65\\5b2b37b2eb231130dbd7e3cd922b00db85b6bb",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "3d7da520259d896c4ada77994dd53003805ba3",
+      "path": ".git\\objects\\68\\3d7da520259d896c4ada77994dd53003805ba3",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "68eb398ecab763e5a833fbeff66752d103b8ac",
+      "path": ".git\\objects\\6b\\68eb398ecab763e5a833fbeff66752d103b8ac",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "b1644f8bd6443260f35f353c494b2fcccd5eb1",
+      "path": ".git\\objects\\6c\\b1644f8bd6443260f35f353c494b2fcccd5eb1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "2f9059f22bfce2f9b578d089e4c9f05f25df65",
+      "path": ".git\\objects\\72\\2f9059f22bfce2f9b578d089e4c9f05f25df65",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "7caedf2a2370f6ffe61409a27f6d9ed584c706",
+      "path": ".git\\objects\\72\\7caedf2a2370f6ffe61409a27f6d9ed584c706",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "8d09b9f73b7c52bc8a7796bc087360f3a77ba6",
+      "path": ".git\\objects\\72\\8d09b9f73b7c52bc8a7796bc087360f3a77ba6",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "9b8e48e9fc10648b1844fab25bfe916a9321a1",
+      "path": ".git\\objects\\72\\9b8e48e9fc10648b1844fab25bfe916a9321a1",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "92059c1c77ca6923eb7efd31b18ba3aab0821c",
+      "path": ".git\\objects\\73\\92059c1c77ca6923eb7efd31b18ba3aab0821c",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "a27d0d5b76c4be1a32778ff794b0199a436070",
+      "path": ".git\\objects\\74\\a27d0d5b76c4be1a32778ff794b0199a436070",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "fe24cef4c2137379dd76a5428b821ba5e9ce3a",
+      "path": ".git\\objects\\75\\fe24cef4c2137379dd76a5428b821ba5e9ce3a",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "20e792734335ba61d8747b72ef95ecba00c0fa",
+      "path": ".git\\objects\\76\\20e792734335ba61d8747b72ef95ecba00c0fa",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "03e4037b1103b5cc9a28903256aa3a4fb0cd3f",
+      "path": ".git\\objects\\77\\03e4037b1103b5cc9a28903256aa3a4fb0cd3f",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "4a28bf40f1eb2fda6e9f5bbcc7e950b6d5b4aa",
+      "path": ".git\\objects\\78\\4a28bf40f1eb2fda6e9f5bbcc7e950b6d5b4aa",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "09da342ec5c588060b39e2cd7ba551e5577402",
+      "path": ".git\\objects\\79\\09da342ec5c588060b39e2cd7ba551e5577402",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "7a0f0d7f2206c2c2436f143200dbe909a65bfc",
+      "path": ".git\\objects\\7a\\7a0f0d7f2206c2c2436f143200dbe909a65bfc",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "0da7939d025efaae87414f7d2917e859ca2713",
+      "path": ".git\\objects\\7c\\0da7939d025efaae87414f7d2917e859ca2713",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "58b32ce6630d9f6887432719ad0a145b9885f2",
+      "path": ".git\\objects\\80\\58b32ce6630d9f6887432719ad0a145b9885f2",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "de131c064177b071dd81be65ee6681cc239e52",
+      "path": ".git\\objects\\84\\de131c064177b071dd81be65ee6681cc239e52",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "89f5a2402c006153d8e929da0e7666d2b83174",
+      "path": ".git\\objects\\86\\89f5a2402c006153d8e929da0e7666d2b83174",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "aeb8bc1b247275d75633d8bb9d965d132be997",
+      "path": ".git\\objects\\87\\aeb8bc1b247275d75633d8bb9d965d132be997",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "493fb6646f14e6e60fd51e90af6836b744c1fe",
+      "path": ".git\\objects\\8d\\493fb6646f14e6e60fd51e90af6836b744c1fe",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "55145f05abb6c226be061960e1a023c8e1dbe9",
+      "path": ".git\\objects\\90\\55145f05abb6c226be061960e1a023c8e1dbe9",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "a20ec2a3b70afd9996a336df614340f9691139",
+      "path": ".git\\objects\\90\\a20ec2a3b70afd9996a336df614340f9691139",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "64a373e0a10167d2f7a4ec0914b4dcc7f01978",
+      "path": ".git\\objects\\93\\64a373e0a10167d2f7a4ec0914b4dcc7f01978",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "fa20fe130acb7ae99fa5161eabc0236f35718c",
+      "path": ".git\\objects\\93\\fa20fe130acb7ae99fa5161eabc0236f35718c",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "834e3b272043b102b2f4d51b170e8167d85b99",
+      "path": ".git\\objects\\96\\834e3b272043b102b2f4d51b170e8167d85b99",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "cdc76e450c9eeefe197218f075918e77f759cd",
+      "path": ".git\\objects\\97\\cdc76e450c9eeefe197218f075918e77f759cd",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "db228d9f2a26e4ff9717cb0922a04fc0af0d1b",
+      "path": ".git\\objects\\98\\db228d9f2a26e4ff9717cb0922a04fc0af0d1b",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "df219b1bfd6ca429676c7975feccd0f2e7c2dc",
+      "path": ".git\\objects\\98\\df219b1bfd6ca429676c7975feccd0f2e7c2dc",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "7fe885fc1532935834b773b52bafa3bdf72df0",
+      "path": ".git\\objects\\9a\\7fe885fc1532935834b773b52bafa3bdf72df0",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "546408f654cb87449f5b7ca4e8575210ef69e2",
+      "path": ".git\\objects\\9d\\546408f654cb87449f5b7ca4e8575210ef69e2",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "f61150522292f3d971e40e1ecebb4eb5318a28",
+      "path": ".git\\objects\\a6\\f61150522292f3d971e40e1ecebb4eb5318a28",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "289957c1b73d3444a889fc8df79db19ff3cbd3",
+      "path": ".git\\objects\\a9\\289957c1b73d3444a889fc8df79db19ff3cbd3",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e77b605a7bc5f103c990b223a87b0270e56977",
+      "path": ".git\\objects\\aa\\e77b605a7bc5f103c990b223a87b0270e56977",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "5b68587a3ab0491e4fe20f8742bb6255980ef6",
+      "path": ".git\\objects\\ad\\5b68587a3ab0491e4fe20f8742bb6255980ef6",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "c62ef12cc0db3bc3489c1b5aad0457af3c1539",
+      "path": ".git\\objects\\b0\\c62ef12cc0db3bc3489c1b5aad0457af3c1539",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "04b94cb43254454a3174e402feb64cdac4735c",
+      "path": ".git\\objects\\b4\\04b94cb43254454a3174e402feb64cdac4735c",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "3251b6e2ae20e84c668ba57c69ca2b73ff788a",
+      "path": ".git\\objects\\b5\\3251b6e2ae20e84c668ba57c69ca2b73ff788a",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "6c1b6750303108ee01b85da05cbaa0e969954d",
+      "path": ".git\\objects\\c4\\6c1b6750303108ee01b85da05cbaa0e969954d",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "ff6a0a7c516183adfef8d9c996b5d4896967c5",
+      "path": ".git\\objects\\c4\\ff6a0a7c516183adfef8d9c996b5d4896967c5",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "11ac69852e3be12b6eca28fb2f97507768fb0b",
+      "path": ".git\\objects\\c8\\11ac69852e3be12b6eca28fb2f97507768fb0b",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "62fc5ab0de79c9df67bcc7dd12efcf70b2ff89",
+      "path": ".git\\objects\\ca\\62fc5ab0de79c9df67bcc7dd12efcf70b2ff89",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "c464c4ad762338b9ef72d05f1c72ea7e3ec472",
+      "path": ".git\\objects\\cb\\c464c4ad762338b9ef72d05f1c72ea7e3ec472",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "de3ec1380755a9f5d40de3e1563b6ce3a90b04",
+      "path": ".git\\objects\\d3\\de3ec1380755a9f5d40de3e1563b6ce3a90b04",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e2505bab14ffff5a57ca7fd3a3c3a32be601c9",
+      "path": ".git\\objects\\d8\\e2505bab14ffff5a57ca7fd3a3c3a32be601c9",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "e09a5bdf55486163d65114cc27ccd7f4afa166",
+      "path": ".git\\objects\\e8\\e09a5bdf55486163d65114cc27ccd7f4afa166",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "ff7652cbb9ff4a23a9540d27a74255c64b73ad",
+      "path": ".git\\objects\\ee\\ff7652cbb9ff4a23a9540d27a74255c64b73ad",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "44212a88c5506fc900b1e5ee7a5f3dd5521476",
+      "path": ".git\\objects\\f0\\44212a88c5506fc900b1e5ee7a5f3dd5521476",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "724c2dd1e0155e4ad17fe92025c7d173150764",
+      "path": ".git\\objects\\f0\\724c2dd1e0155e4ad17fe92025c7d173150764",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "8d3e6704c91ea98699cdd3c2ae9ee076f29d30",
+      "path": ".git\\objects\\f0\\8d3e6704c91ea98699cdd3c2ae9ee076f29d30",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "728102b95950e29067cd9c87d70777209d88fb",
+      "path": ".git\\objects\\f2\\728102b95950e29067cd9c87d70777209d88fb",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "844df5137f4a26c2599ff0986ef23653687bbc",
+      "path": ".git\\objects\\f2\\844df5137f4a26c2599ff0986ef23653687bbc",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "da4fc01a558ff9e5a64124e80db86901ecdbe7",
+      "path": ".git\\objects\\f6\\da4fc01a558ff9e5a64124e80db86901ecdbe7",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "af8a1d064cf64fb420b0385c74022467bb2ea7",
+      "path": ".git\\objects\\fd\\af8a1d064cf64fb420b0385c74022467bb2ea7",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "07a85229bb32dd6aac425115518401e690223a",
+      "path": ".git\\objects\\fe\\07a85229bb32dd6aac425115518401e690223a",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.idx",
+      "path": ".git\\objects\\pack\\pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.idx",
+      "extension": ".idx",
+      "category": "other"
+    },
+    {
+      "name": "pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.pack",
+      "path": ".git\\objects\\pack\\pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.pack",
+      "extension": ".pack",
+      "category": "other"
+    },
+    {
+      "name": "pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.rev",
+      "path": ".git\\objects\\pack\\pack-1f78f56d9a51bf6dd17f0137c08489ef5e9eff69.rev",
+      "extension": ".rev",
+      "category": "other"
+    },
+    {
+      "name": "master",
+      "path": ".git\\refs\\heads\\master",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "HEAD",
+      "path": ".git\\refs\\remotes\\origin\\HEAD",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "main",
+      "path": ".git\\refs\\remotes\\origin\\main",
+      "extension": "",
+      "category": "other"
+    },
+    {
+      "name": "action-plan.md",
+      "path": "docs\\action-plan.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "board.html",
+      "path": "docs\\board.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "board.md",
+      "path": "docs\\board.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "box-open-minyo-catalog.jsonl",
+      "path": "docs\\box-open-minyo-catalog.jsonl",
+      "extension": ".jsonl",
+      "category": "other"
+    },
+    {
+      "name": "box-open-minyo-catalog.md",
+      "path": "docs\\box-open-minyo-catalog.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "box-openminyou-catalog.jsonl",
+      "path": "docs\\box-openminyou-catalog.jsonl",
+      "extension": ".jsonl",
+      "category": "other"
+    },
+    {
+      "name": "box-openminyou-catalog.md",
+      "path": "docs\\box-openminyou-catalog.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "calendar.md",
+      "path": "docs\\calendar.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "collaborator-recruit.md",
+      "path": "docs\\collaborator-recruit.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "concept.md",
+      "path": "docs\\concept.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "connections.md",
+      "path": "docs\\connections.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "dev-diary.md",
+      "path": "docs\\dev-diary.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "endorsement-brief.html",
+      "path": "docs\\endorsement-brief.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "endorsement-brief.pdf",
+      "path": "docs\\endorsement-brief.pdf",
+      "extension": ".pdf",
+      "category": "document"
+    },
+    {
+      "name": "essay-genpatsu-minyo.md",
+      "path": "docs\\essay-genpatsu-minyo.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "kainan-demo.html",
+      "path": "docs\\kainan-demo.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "kainan-demo.pdf",
+      "path": "docs\\kainan-demo.pdf",
+      "extension": ".pdf",
+      "category": "document"
+    },
+    {
+      "name": "kikakusho.md",
+      "path": "docs\\kikakusho.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "poc-clusters.jsonl",
+      "path": "docs\\poc-clusters.jsonl",
+      "extension": ".jsonl",
+      "category": "other"
+    },
+    {
+      "name": "poc-clusters.md",
+      "path": "docs\\poc-clusters.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "presentation-5min-script.txt",
+      "path": "docs\\presentation-5min-script.txt",
+      "extension": ".txt",
+      "category": "document"
+    },
+    {
+      "name": "presentation-5min.md",
+      "path": "docs\\presentation-5min.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "progress.md",
+      "path": "docs\\progress.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "proposal.html",
+      "path": "docs\\proposal.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "proposal.md",
+      "path": "docs\\proposal.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "proposal.pdf",
+      "path": "docs\\proposal.pdf",
+      "extension": ".pdf",
+      "category": "document"
+    },
+    {
+      "name": "repo-map.json",
+      "path": "docs\\repo-map.json",
+      "extension": ".json",
+      "category": "code"
+    },
+    {
+      "name": "repo-map.md",
+      "path": "docs\\repo-map.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "slides.html",
+      "path": "docs\\slides.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "slides.md",
+      "path": "docs\\slides.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "slides.pdf",
+      "path": "docs\\slides.pdf",
+      "extension": ".pdf",
+      "category": "document"
+    },
+    {
+      "name": "strategy.md",
+      "path": "docs\\strategy.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "structure-clusters-2026-12-07.jsonl",
+      "path": "docs\\structure-clusters-2026-12-07.jsonl",
+      "extension": ".jsonl",
+      "category": "other"
+    },
+    {
+      "name": "structure-clusters-2026-12-07.md",
+      "path": "docs\\structure-clusters-2026-12-07.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-design.md",
+      "path": "docs\\survey-design.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-plan.md",
+      "path": "docs\\survey-plan.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-prefecture-forms-2026-12-08.md",
+      "path": "docs\\survey-prefecture-forms-2026-12-08.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-prototype.html",
+      "path": "docs\\survey-prototype.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "survey-questions.md",
+      "path": "docs\\survey-questions.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-targets.md",
+      "path": "docs\\survey-targets.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-uiux.md",
+      "path": "docs\\survey-uiux.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey-wakayama-plan-2026-12-08.md",
+      "path": "docs\\survey-wakayama-plan-2026-12-08.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "survey.html",
+      "path": "docs\\survey.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "timeline.html",
+      "path": "docs\\timeline.html",
+      "extension": ".html",
+      "category": "document"
+    },
+    {
+      "name": "timeline.md",
+      "path": "docs\\timeline.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "udc-consultation-draft.md",
+      "path": "docs\\udc-consultation-draft.md",
+      "extension": ".md",
+      "category": "document"
+    },
+    {
+      "name": "udc-secretariat-question.md",
+      "path": "docs\\udc-secretariat-question.md",
+      "extension": ".md",
+      "category": "document"
+    }
+  ],
+  "folders": [
+    {
+      "path": "",
+      "count": 10
+    },
+    {
+      "path": ".git",
+      "count": 5
+    },
+    {
+      "path": ".git\\logs",
+      "count": 1
+    },
+    {
+      "path": ".git\\logs\\refs",
+      "count": 2
+    },
+    {
+      "path": ".git\\logs\\refs\\remotes",
+      "count": 1
+    },
+    {
+      "path": ".git\\objects",
+      "count": 81
+    },
+    {
+      "path": ".git\\refs",
+      "count": 4
+    },
+    {
+      "path": ".git\\refs\\remotes",
+      "count": 1
+    }
+  ]
+}
