@@ -26,7 +26,7 @@
 - 提案書：docs/proposal.md（正本。html / pdf は書き出し）
 - プレゼン資料：docs/slides.md（正本。html / pdf は書き出し）
 - 登録簿：docs/repo-map.json（人間用は docs/repo-map.md）
-- エコシステム設計図：docs/ecosystem.md（傘と5層、データの川4本）
+- エコシステム設計図：docs/ecosystem.md（傘と5層、データの川4本。SVG図：docs/ecosystem.svg）
 - repo 間接続仕様：docs/related-spec.md（各repoの RELATED.md / related.json の形）
 - 内部構造：docs/structure-clusters-2026-12-07.md（クラスタリング目録、機械可読は同名 .jsonl）
 - POC別構造：docs/poc-clusters.md（POCごとに整理した目録、機械可読は docs/poc-clusters.jsonl）
